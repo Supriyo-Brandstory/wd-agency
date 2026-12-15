@@ -1,6 +1,6 @@
 {
   "node": {
-    "60131bc44ed4ae9e26e98fd03a7bb259e58d6162b2": {
+    "60b90d5f4a21c9ed0b4141b875894e9274b80688e8": {
       "workers": {
         "app/admin/dashboard/enquiry/page": {
           "moduleId": 883179,
@@ -12,7 +12,7 @@
       "exportedName": "getEnquiries",
       "filename": "src/app/admin/dashboard/enquiry/action.js"
     },
-    "4013351133bab066681c4697e3dc9e9c7794627b9a": {
+    "4021dd91dcea52a0753efc6e9593e4707b6cf9f93b": {
       "workers": {
         "app/admin/dashboard/enquiry/page": {
           "moduleId": 883179,

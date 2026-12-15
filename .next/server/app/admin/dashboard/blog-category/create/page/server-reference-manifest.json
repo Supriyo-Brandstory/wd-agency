@@ -1,6 +1,6 @@
 {
   "node": {
-    "7022bd44f96aeb44b8217cae4074dda0590758d84e": {
+    "70a549d552f2ae0837aa6142a28d7dad42351e1222": {
       "workers": {
         "app/admin/dashboard/blog-category/create/page": {
           "moduleId": 651239,

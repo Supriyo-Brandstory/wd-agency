@@ -1,6 +1,6 @@
 {
   "node": {
-    "404e2d05f4bb14079693b6aa0840b9c5becbbff6a2": {
+    "40f72f192a8ed3b5cd65bdea597a5f69a160e8c99f": {
       "workers": {
         "app/admin/dashboard/seo/edit/[id]/page": {
           "moduleId": 492295,
@@ -12,7 +12,7 @@
       "exportedName": "getSeoById",
       "filename": "src/app/admin/dashboard/seo/actions.js"
     },
-    "601bf3a79ecaf0437d459acb938992aaf9cc30f634": {
+    "60cfcfe3be629bdfdc3f69400eccd719670414134c": {
       "workers": {
         "app/admin/dashboard/seo/edit/[id]/page": {
           "moduleId": 492295,

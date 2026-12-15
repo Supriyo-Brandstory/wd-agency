@@ -1,0 +1,3 @@
+module.exports=[184401,629906,a=>{"use strict";var b=a.i(405050);let c=(0,b.createServerReference)("60b90d5f4a21c9ed0b4141b875894e9274b80688e8",b.callServer,void 0,b.findSourceMapURL,"getEnquiries");a.s(["getEnquiries",0,c],184401);let d=(0,b.createServerReference)("4021dd91dcea52a0753efc6e9593e4707b6cf9f93b",b.callServer,void 0,b.findSourceMapURL,"deleteEnquiry");a.s(["deleteEnquiry",0,d],629906)},453416,a=>{"use strict";a.s([],319543),a.i(319543);var b=a.i(263237);a.i(184401),a.i(629906),a.s(["createEnquiry",()=>b.createEnquiry],453416)}];
+
+//# sourceMappingURL=src_app_admin_dashboard_enquiry_05wb7i-._.js.map
