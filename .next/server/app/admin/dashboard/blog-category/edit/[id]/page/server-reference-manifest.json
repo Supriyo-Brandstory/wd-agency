@@ -1,6 +1,6 @@
 {
   "node": {
-    "40c467f616f0c0f1a121b0ab0d6fd5e303869cedf0": {
+    "400d68f895ad659c4895067b5330f8c75db339bdd8": {
       "workers": {
         "app/admin/dashboard/blog-category/edit/[id]/page": {
           "moduleId": 273135,
@@ -12,7 +12,7 @@
       "exportedName": "getBlogCategoryById",
       "filename": "src/app/admin/dashboard/blog-category/actions.js"
     },
-    "78b4c933aab72981d2c26419b27044ffb73f3a841f": {
+    "784f8f73a9545ef99c17d52a66ee3a1af0abac4c44": {
       "workers": {
         "app/admin/dashboard/blog-category/edit/[id]/page": {
           "moduleId": 273135,

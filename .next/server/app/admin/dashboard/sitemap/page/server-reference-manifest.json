@@ -1,6 +1,6 @@
 {
   "node": {
-    "008b4087a56b60ba40f4598b09e7e6ee1627f7168e": {
+    "00c081435b5065d63a5ff55cd1820c60f3f10d2472": {
       "workers": {
         "app/admin/dashboard/sitemap/page": {
           "moduleId": 144521,
@@ -12,7 +12,7 @@
       "exportedName": "getSitemap",
       "filename": "src/app/admin/dashboard/sitemap/actions.js"
     },
-    "40ce5676ba9d43718622dd961f4dd6274981970753": {
+    "405b5200aef6254cbf4360614bf84853100a9de015": {
       "workers": {
         "app/admin/dashboard/sitemap/page": {
           "moduleId": 144521,

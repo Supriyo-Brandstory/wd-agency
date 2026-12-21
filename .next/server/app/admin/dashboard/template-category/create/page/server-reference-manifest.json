@@ -1,6 +1,6 @@
 {
   "node": {
-    "6080936c9287730008fd449fe6b692735e9e9845da": {
+    "60e205cdd6b9472f133a0116f5473691d371cd8075": {
       "workers": {
         "app/admin/dashboard/template-category/create/page": {
           "moduleId": 910705,

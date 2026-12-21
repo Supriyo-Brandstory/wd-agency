@@ -194,6 +194,54 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/admin/dashboard/career": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/admin/dashboard/career",
+      "dataRoute": "/admin/dashboard/career.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/admin/dashboard/career/create": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/admin/dashboard/career/create",
+      "dataRoute": "/admin/dashboard/career/create.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/admin/dashboard/custom-page": {
       "experimentalBypassFor": [
         {
@@ -486,8 +534,8 @@
   "dynamicRoutes": {},
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "cb07c6baad1a7805c91374828528a20a",
-    "previewModeSigningKey": "581764d2049dd7d804579d2e68bdd8c248969a801cfc251d2cd44765d3e1a400",
-    "previewModeEncryptionKey": "098e6dd850ea0c2cc1aeec960154e52a245a4685cff102dd2622b458a370d707"
+    "previewModeId": "906cf14d7f4140b9d35def55753c8ddd",
+    "previewModeSigningKey": "8d4e62f87715a79835e17059b5476b30ab110a6a29d878bf53c30d088f6c4147",
+    "previewModeEncryptionKey": "bce05c90e38197e32b214be5d248059969ebdfdbdd062bf708cbb133d664c8d5"
   }
 }

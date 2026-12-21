@@ -1,18 +1,6 @@
 {
   "node": {
-    "400b5e29441d395dda9331a5fc3c893cc880f4568a": {
-      "workers": {
-        "app/(frontend)/(pages)/bank-website-design/page": {
-          "moduleId": 378868,
-          "async": false,
-          "exportedName": "createSeoData",
-          "filename": "src/app/admin/dashboard/seo/actions.js"
-        }
-      },
-      "exportedName": "createSeoData",
-      "filename": "src/app/admin/dashboard/seo/actions.js"
-    },
-    "40ace7177ce0ad2e3b7476bb5d23bdb710e56ef58a": {
+    "401e94651cebb5454c91d5c62324e306c8615973ad": {
       "workers": {
         "app/(frontend)/(pages)/bank-website-design/page": {
           "moduleId": 378868,
@@ -24,7 +12,19 @@
       "exportedName": "deleteSeoData",
       "filename": "src/app/admin/dashboard/seo/actions.js"
     },
-    "40f72f192a8ed3b5cd65bdea597a5f69a160e8c99f": {
+    "40c2f6cc9074f10166ba1bfda0cdb9c920cc1a4bd2": {
+      "workers": {
+        "app/(frontend)/(pages)/bank-website-design/page": {
+          "moduleId": 378868,
+          "async": false,
+          "exportedName": "createSeoData",
+          "filename": "src/app/admin/dashboard/seo/actions.js"
+        }
+      },
+      "exportedName": "createSeoData",
+      "filename": "src/app/admin/dashboard/seo/actions.js"
+    },
+    "40d4d1ac8eb410d9abae14aa2ec9f2a0be1aa5f091": {
       "workers": {
         "app/(frontend)/(pages)/bank-website-design/page": {
           "moduleId": 378868,
@@ -36,19 +36,7 @@
       "exportedName": "getSeoById",
       "filename": "src/app/admin/dashboard/seo/actions.js"
     },
-    "6052e63f186107f7cb8b22e6740baf50b5e953b2b0": {
-      "workers": {
-        "app/(frontend)/(pages)/bank-website-design/page": {
-          "moduleId": 378868,
-          "async": false,
-          "exportedName": "getSeoData",
-          "filename": "src/app/admin/dashboard/seo/actions.js"
-        }
-      },
-      "exportedName": "getSeoData",
-      "filename": "src/app/admin/dashboard/seo/actions.js"
-    },
-    "60cfcfe3be629bdfdc3f69400eccd719670414134c": {
+    "60207c0af2273430eebf44d7e9cc2411c925bc5d64": {
       "workers": {
         "app/(frontend)/(pages)/bank-website-design/page": {
           "moduleId": 378868,
@@ -60,7 +48,19 @@
       "exportedName": "updateSeoData",
       "filename": "src/app/admin/dashboard/seo/actions.js"
     },
-    "7f6da8043736bb7e2bdad38d1d660a9a17432de0fe": {
+    "60996ec5b8efcbc58cb1cec1d16d337f244f131b84": {
+      "workers": {
+        "app/(frontend)/(pages)/bank-website-design/page": {
+          "moduleId": 378868,
+          "async": false,
+          "exportedName": "getSeoData",
+          "filename": "src/app/admin/dashboard/seo/actions.js"
+        }
+      },
+      "exportedName": "getSeoData",
+      "filename": "src/app/admin/dashboard/seo/actions.js"
+    },
+    "7f0be3a10b98b0cb6b1275284f2efa4275475fbaf9": {
       "workers": {
         "app/(frontend)/(pages)/bank-website-design/page": {
           "moduleId": 378868,
@@ -72,7 +72,7 @@
       "exportedName": "getSeoDataByPageUrl",
       "filename": "src/app/admin/dashboard/seo/actions.js"
     },
-    "00d741a5ad0a6464ce57e75a2a6846a919fce36160": {
+    "00d02b1cb412dfd480b9a7011780c7a85301e06be9": {
       "workers": {
         "app/(frontend)/(pages)/bank-website-design/page": {
           "moduleId": 378868,
@@ -84,7 +84,7 @@
       "exportedName": "getTemplates",
       "filename": "src/app/admin/dashboard/template/actions.js"
     },
-    "60d36718a1f7e75600e496b42967c4a7a6c42679aa": {
+    "60d5636b67d553ce92d9f715858940805e6f9125ff": {
       "workers": {
         "app/(frontend)/(pages)/bank-website-design/page": {
           "moduleId": 378868,

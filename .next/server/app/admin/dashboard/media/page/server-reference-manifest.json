@@ -1,6 +1,6 @@
 {
   "node": {
-    "40a0cb9efb79f136adc602735b26320e05ce950fc5": {
+    "4009a1f56138e43352d16b1165bcee3b06477655a2": {
       "workers": {
         "app/admin/dashboard/media/page": {
           "moduleId": 871680,
@@ -12,7 +12,7 @@
       "exportedName": "getMedia",
       "filename": "src/app/admin/dashboard/media/actions.js"
     },
-    "60cb6a1ea15608dcf07fe811792d40e10d361dce1a": {
+    "606b859a20d9d352b690b12876bb49d45d633e669d": {
       "workers": {
         "app/admin/dashboard/media/page": {
           "moduleId": 871680,
@@ -24,7 +24,7 @@
       "exportedName": "createFolder",
       "filename": "src/app/admin/dashboard/media/actions.js"
     },
-    "404bff991933c7db9f852a1ab88703a5c58a0fd268": {
+    "4068d1b158d6552e56a3300fa56c5ca51704ef067e": {
       "workers": {
         "app/admin/dashboard/media/page": {
           "moduleId": 871680,
@@ -36,7 +36,7 @@
       "exportedName": "deleteMedia",
       "filename": "src/app/admin/dashboard/media/actions.js"
     },
-    "409c7b7241359e4ae1fb8e3ba50f0a2ab2844428e0": {
+    "4014ada5b5ddb2e5edc6d993fe3a6863d9a10337ec": {
       "workers": {
         "app/admin/dashboard/media/page": {
           "moduleId": 871680,

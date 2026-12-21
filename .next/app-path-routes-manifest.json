@@ -10,6 +10,9 @@
   "/(frontend)/(pages)/bank-website-design/page": "/bank-website-design",
   "/(frontend)/(pages)/blog/[slug]/page": "/blog/[slug]",
   "/(frontend)/(pages)/blog/page": "/blog",
+  "/(frontend)/(pages)/career/page": "/career",
+  "/(frontend)/(pages)/careers/[slug]/page": "/careers/[slug]",
+  "/(frontend)/(pages)/careers/page": "/careers",
   "/(frontend)/(pages)/case-studies/cover-b-website/page": "/case-studies/cover-b-website",
   "/(frontend)/(pages)/case-studies/crystal-plaza/page": "/case-studies/crystal-plaza",
   "/(frontend)/(pages)/case-studies/equence/page": "/case-studies/equence",
@@ -118,6 +121,9 @@
   "/admin/dashboard/blog/create/page": "/admin/dashboard/blog/create",
   "/admin/dashboard/blog/edit/[id]/page": "/admin/dashboard/blog/edit/[id]",
   "/admin/dashboard/blog/page": "/admin/dashboard/blog",
+  "/admin/dashboard/career/create/page": "/admin/dashboard/career/create",
+  "/admin/dashboard/career/edit/[id]/page": "/admin/dashboard/career/edit/[id]",
+  "/admin/dashboard/career/page": "/admin/dashboard/career",
   "/admin/dashboard/custom-page/create/page": "/admin/dashboard/custom-page/create",
   "/admin/dashboard/custom-page/edit/[id]/page": "/admin/dashboard/custom-page/edit/[id]",
   "/admin/dashboard/custom-page/page": "/admin/dashboard/custom-page",
@@ -139,6 +145,7 @@
   "/api/admin/download-sample-template/route": "/api/admin/download-sample-template",
   "/api/admin/login/route": "/api/admin/login",
   "/api/admin/logout/route": "/api/admin/logout",
+  "/api/careers/apply/route": "/api/careers/apply",
   "/demo-live/[slug]/page": "/demo-live/[slug]",
   "/sitemap.xml/route": "/sitemap.xml"
 }

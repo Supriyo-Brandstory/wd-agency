@@ -39,6 +39,14 @@
       "namedRegex": "^/admin/dashboard/blog\\-category/edit/(?<nxtPid>[^/]+?)(?:/)?$"
     },
     {
+      "page": "/admin/dashboard/career/edit/[id]",
+      "regex": "^/admin/dashboard/career/edit/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/admin/dashboard/career/edit/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
       "page": "/admin/dashboard/custom-page/edit/[id]",
       "regex": "^/admin/dashboard/custom\\-page/edit/([^/]+?)(?:/)?$",
       "routeKeys": {
@@ -77,6 +85,14 @@
         "nxtPslug": "nxtPslug"
       },
       "namedRegex": "^/blog/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/careers/[slug]",
+      "regex": "^/careers/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/careers/(?<nxtPslug>[^/]+?)(?:/)?$"
     },
     {
       "page": "/demo-live/[slug]",
@@ -179,6 +195,18 @@
       "namedRegex": "^/admin/dashboard/blog\\-category/create(?:/)?$"
     },
     {
+      "page": "/admin/dashboard/career",
+      "regex": "^/admin/dashboard/career(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/dashboard/career(?:/)?$"
+    },
+    {
+      "page": "/admin/dashboard/career/create",
+      "regex": "^/admin/dashboard/career/create(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/dashboard/career/create(?:/)?$"
+    },
+    {
       "page": "/admin/dashboard/custom-page",
       "regex": "^/admin/dashboard/custom\\-page(?:/)?$",
       "routeKeys": {},
@@ -269,6 +297,12 @@
       "namedRegex": "^/api/admin/logout(?:/)?$"
     },
     {
+      "page": "/api/careers/apply",
+      "regex": "^/api/careers/apply(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/careers/apply(?:/)?$"
+    },
+    {
       "page": "/architect-website-design",
       "regex": "^/architect\\-website\\-design(?:/)?$",
       "routeKeys": {},
@@ -303,6 +337,18 @@
       "regex": "^/blog(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/blog(?:/)?$"
+    },
+    {
+      "page": "/career",
+      "regex": "^/career(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/career(?:/)?$"
+    },
+    {
+      "page": "/careers",
+      "regex": "^/careers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/careers(?:/)?$"
     },
     {
       "page": "/case-studies",
