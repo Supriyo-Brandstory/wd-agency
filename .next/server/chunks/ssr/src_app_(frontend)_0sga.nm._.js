@@ -1,0 +1,3 @@
+module.exports=[822506,a=>{a.v({commonBanner:"commonBanner-module__CnEbAW__commonBanner"})},95052,a=>{"use strict";var b=a.i(187924);a.i(572131);var c=a.i(346271),d=a.i(822506);a.s(["default",0,({bannerImage:a,title:e,subtitle:f})=>(0,b.jsx)(c.motion.div,{className:d.default.commonBanner,style:{"--banner-image":a},initial:"hidden",animate:"visible",variants:{hidden:{opacity:0,y:-50},visible:{opacity:1,y:0,transition:{duration:.6,ease:"easeOut"}}},children:(0,b.jsxs)("div",{className:"frame-1200 py-100 sm-pt-0 sm-pb-50 sm-px-20 text-center",children:[(0,b.jsx)("h1",{children:e}),(0,b.jsx)("p",{className:"frame-800 mb-40 sm-mb-30",children:f})]})})])}];
+
+//# sourceMappingURL=src_app_%28frontend%29_0sga.nm._.js.map

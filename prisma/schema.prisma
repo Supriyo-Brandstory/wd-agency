@@ -103,3 +103,48 @@ model CustomPage {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 }
+
+model JobPosting {
+  id               Int                 @id @default(autoincrement())
+  title            String
+  slug             String              @unique
+  department       String?
+  location         String?
+  jobType          String?
+  experience       String?
+  salary           String?
+  shortDescription String?             @db.Text
+  description      String              @db.LongText
+  requirements     String?             @db.LongText
+  isActive         Boolean             @default(true)
+  applications     CareerApplication[]
+  createdAt        DateTime            @default(now())
+  updatedAt        DateTime            @updatedAt
+}
+
+model CareerApplication {
+  id                 Int         @id @default(autoincrement())
+  jobId              Int?
+  job                JobPosting? @relation(fields: [jobId], references: [id], onDelete: SetNull)
+  jobTitle           String?
+  fullName           String
+  mobilePhone        String
+  email              String
+  gender             String
+  nationality        String?
+  resumePath         String?
+  additionalDocsPath String?
+  dateOfBirth        String?
+  experienceYears    Int?
+  experienceMonths   Int?
+  currentSalary      String?
+  expectedSalary     String?
+  availableToJoin    Int?
+  currentLocation    String?
+  experienceDetails  String?     @db.Text
+  educationDetails   String?     @db.Text
+  skills             String?     @db.Text
+  mondayItemId       String?
+  submittedPageUrl   String?
+  createdAt          DateTime    @default(now())
+}

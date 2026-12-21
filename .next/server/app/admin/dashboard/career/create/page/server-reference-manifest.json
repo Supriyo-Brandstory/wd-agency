@@ -1,0 +1,17 @@
+{
+  "node": {
+    "401c3732640117fa6e136e2485fc30f40a4707bfde": {
+      "workers": {
+        "app/admin/dashboard/career/create/page": {
+          "moduleId": 795294,
+          "async": false,
+          "exportedName": "createJobPosting",
+          "filename": "src/app/admin/dashboard/career/actions.js"
+        }
+      },
+      "exportedName": "createJobPosting",
+      "filename": "src/app/admin/dashboard/career/actions.js"
+    }
+  },
+  "edge": {}
+}
