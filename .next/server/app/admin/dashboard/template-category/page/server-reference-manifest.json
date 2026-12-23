@@ -1,6 +1,6 @@
 {
   "node": {
-    "40f90b7ef507db23c0afaf8dd407afdfc8e822727a": {
+    "402ee63cc93e8866dcc91660a56d6206b0f2bf75aa": {
       "workers": {
         "app/admin/dashboard/template-category/page": {
           "moduleId": 435704,
@@ -12,7 +12,7 @@
       "exportedName": "deleteTemplateCategory",
       "filename": "src/app/admin/dashboard/template-category/actions.js"
     },
-    "60d5636b67d553ce92d9f715858940805e6f9125ff": {
+    "609494ea4ffcabc1302ce27f104560284321df765f": {
       "workers": {
         "app/admin/dashboard/template-category/page": {
           "moduleId": 435704,

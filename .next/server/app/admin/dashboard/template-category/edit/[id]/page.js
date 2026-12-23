@@ -1,7 +1,7 @@
 var R=require("../../../../../../chunks/ssr/[turbopack]_runtime.js")("server/app/admin/dashboard/template-category/edit/[id]/page.js")
 R.c("server/chunks/ssr/[root-of-the-server]__0jy2hme._.js")
 R.c("server/chunks/ssr/node_modules_next_dist_esm_build_templates_app-page_08n..ub.js")
-R.c("server/chunks/ssr/[root-of-the-server]__0ubotc2._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0zadaww._.js")
 R.c("server/chunks/ssr/[root-of-the-server]__0ja5ekc._.js")
 R.c("server/chunks/ssr/node_modules_next_dist_compiled_@opentelemetry_api_index_0zv0b3p.js")
 R.c("server/chunks/ssr/src_app_not-found_jsx_0~64g6x._.js")

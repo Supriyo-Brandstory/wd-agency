@@ -1,6 +1,6 @@
 {
   "node": {
-    "40b0efe77f42ae0b01c1a0b4325265a5987675128b": {
+    "403227f87c08953c4a4c204ff0a960df0338df6b39": {
       "workers": {
         "app/admin/dashboard/blog/page": {
           "moduleId": 670038,
@@ -12,7 +12,7 @@
       "exportedName": "deleteBlog",
       "filename": "src/app/admin/dashboard/blog/actions.js"
     },
-    "6042c87a2f671166876e8843d9707702b8589bd72c": {
+    "601d0ea1e4358f734e127456a7ee4f6d17cb7b5e3c": {
       "workers": {
         "app/admin/dashboard/blog/page": {
           "moduleId": 670038,

@@ -3,6 +3,8 @@ import { mkdir, writeFile } from "fs/promises";
 import path from "path";
 import db from "../../../../../prisma/db.js";
 import { sendCareerToMondayCRM } from "@/lib/monday_career_crm";
+import { sendCareerApplicationEmail } from "@/lib/mailer";
+import { LeadCsvService } from "@/lib/lead_csv_service";
 
 const MAX_FILE_SIZE = 10 * 1024 * 1024; // 10MB
 const ALLOWED_RESUME_EXTS = new Set([".doc", ".pdf", ".docx", ".rtf", ".odt"]);
@@ -157,49 +159,88 @@ export async function POST(request) {
       },
     });
 
-    // Push to Monday.com CRM + upload files
-    const crmResult = await sendCareerToMondayCRM(
-      {
-        fullName,
-        mobilePhone,
-        phoneCountryShortName,
-        email,
-        gender,
-        nationalityCode,
-        nationalityName,
-        dateOfBirth,
-        experienceYears,
-        experienceMonths,
-        currentSalary,
-        expectedSalary,
-        availableToJoin,
-        currentLocation,
-        experienceDetails,
-        educationDetails,
-        skills,
-        jobTitle,
-      },
-      {
-        resume: {
-          buffer: resumeBuffer,
-          name: resumeFile.name,
-          type: resumeFile.type,
-        },
-        additionalDocs: hasAdditionalDocs
-          ? {
-              buffer: additionalDocsBuffer,
-              name: additionalDocsFile.name,
-              type: additionalDocsFile.type,
-            }
-          : null,
-      }
-    );
+    const crmPayload = {
+      fullName,
+      mobilePhone,
+      phoneCountryShortName,
+      email,
+      gender,
+      nationalityCode,
+      nationalityName,
+      dateOfBirth,
+      experienceYears,
+      experienceMonths,
+      currentSalary,
+      expectedSalary,
+      availableToJoin,
+      currentLocation,
+      experienceDetails,
+      educationDetails,
+      skills,
+      jobTitle,
+      submittedPageUrl,
+    };
 
-    if (crmResult?.success && crmResult.itemId) {
+    const crmFiles = {
+      resume: {
+        buffer: resumeBuffer,
+        name: resumeFile.name,
+        type: resumeFile.type,
+      },
+      additionalDocs: hasAdditionalDocs
+        ? {
+            buffer: additionalDocsBuffer,
+            name: additionalDocsFile.name,
+            type: additionalDocsFile.type,
+          }
+        : null,
+    };
+
+    // Push to Monday.com CRM + upload files, and send SMTP email notification
+    const [crmResult] = await Promise.all([
+      sendCareerToMondayCRM(crmPayload, crmFiles),
+      sendCareerApplicationEmail(crmPayload, crmFiles),
+    ]);
+
+    const mondayItemId = crmResult?.success && crmResult.itemId ? crmResult.itemId : null;
+    if (mondayItemId) {
       await db.careerApplication.update({
         where: { id: application.id },
-        data: { mondayItemId: crmResult.itemId },
+        data: { mondayItemId },
       });
+    }
+
+    // Append to combined CSV (non-blocking on failure)
+    try {
+      const expText = [
+        experienceYears !== null ? `${experienceYears}y` : "",
+        experienceMonths !== null ? `${experienceMonths}m` : "",
+      ]
+        .filter(Boolean)
+        .join(" ");
+
+      const detailsParts = [
+        currentLocation ? `Location: ${currentLocation}` : "",
+        skills ? `Skills: ${skills}` : "",
+        experienceDetails ? `Experience: ${experienceDetails}` : "",
+      ].filter(Boolean);
+
+      await LeadCsvService.appendLead({
+        leadType: "Career",
+        name: fullName,
+        email,
+        phone: mobilePhone,
+        companyOrPosition: jobTitle || "General Application",
+        servicesOrExperience: expText,
+        budgetOrNationality: nationalityName || "",
+        messageOrDetails: detailsParts.join(" | "),
+        pageUrl: submittedPageUrl || "",
+        mondayStatus: mondayItemId ? "Synced" : "Not Synced",
+        mondayItemId: mondayItemId || "",
+        submittedAt: application.createdAt.toISOString(),
+      });
+    } catch (csvError) {
+      console.error("CSV append error (career):", csvError);
     }
 
     return NextResponse.json({

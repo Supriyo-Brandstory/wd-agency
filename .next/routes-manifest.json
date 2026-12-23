@@ -279,10 +279,22 @@
       "namedRegex": "^/admin/dashboard/template\\-category/create(?:/)?$"
     },
     {
+      "page": "/admin/enquiries-export-csv",
+      "regex": "^/admin/enquiries\\-export\\-csv(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/enquiries\\-export\\-csv(?:/)?$"
+    },
+    {
       "page": "/api/admin/download-sample-template",
       "regex": "^/api/admin/download\\-sample\\-template(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/api/admin/download\\-sample\\-template(?:/)?$"
+    },
+    {
+      "page": "/api/admin/enquiries-export-csv",
+      "regex": "^/api/admin/enquiries\\-export\\-csv(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/enquiries\\-export\\-csv(?:/)?$"
     },
     {
       "page": "/api/admin/login",

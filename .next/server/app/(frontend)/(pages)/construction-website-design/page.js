@@ -2,7 +2,7 @@ var R=require("../../../../chunks/ssr/[turbopack]_runtime.js")("server/app/(fron
 R.c("server/chunks/ssr/src_app_(frontend)_02k~~_y._.js")
 R.c("server/chunks/ssr/node_modules_next_dist_esm_build_templates_app-page_128_wb~.js")
 R.c("server/chunks/ssr/[root-of-the-server]__0v~e621._.js")
-R.c("server/chunks/ssr/[root-of-the-server]__0ubotc2._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0zadaww._.js")
 R.c("server/chunks/ssr/[root-of-the-server]__0ja5ekc._.js")
 R.c("server/chunks/ssr/node_modules_next_dist_compiled_@opentelemetry_api_index_0zv0b3p.js")
 R.c("server/chunks/ssr/src_app_not-found_jsx_0~64g6x._.js")

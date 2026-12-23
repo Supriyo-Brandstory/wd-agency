@@ -1,6 +1,6 @@
 {
   "node": {
-    "4027ab0cb194f25910d5d6a2aacff1a049dcd96513": {
+    "404e4faa4670f53707ce8a2d3cf5992fca2ea985f4": {
       "workers": {
         "app/admin/dashboard/template/edit/[id]/page": {
           "moduleId": 381852,
@@ -12,7 +12,7 @@
       "exportedName": "getTemplateById",
       "filename": "src/app/admin/dashboard/template/actions.js"
     },
-    "4036b314fea8da43aa275fdaf20d5f0ccbeb602b78": {
+    "408e3b3c979140917287930ff8236d61862559c663": {
       "workers": {
         "app/admin/dashboard/template/edit/[id]/page": {
           "moduleId": 381852,
@@ -24,7 +24,7 @@
       "exportedName": "updateTemplate",
       "filename": "src/app/admin/dashboard/template/actions.js"
     },
-    "60d5636b67d553ce92d9f715858940805e6f9125ff": {
+    "609494ea4ffcabc1302ce27f104560284321df765f": {
       "workers": {
         "app/admin/dashboard/template/edit/[id]/page": {
           "moduleId": 381852,

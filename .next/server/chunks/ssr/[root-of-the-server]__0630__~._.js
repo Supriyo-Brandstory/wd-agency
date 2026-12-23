@@ -1,0 +1,20 @@
+module.exports=[522734,(a,b,c)=>{b.exports=a.x("fs",()=>require("fs"))},254799,(a,b,c)=>{b.exports=a.x("crypto",()=>require("crypto"))},406461,(a,b,c)=>{b.exports=a.x("zlib",()=>require("zlib"))},839983,a=>{"use strict";var b=a.i(522734),c=a.i(814747),d=a.i(271518);function e(){let a=process.env.NEXT_PUBLIC_SITE_URL||process.env.SITE_URL;return a?a.trim().replace(/\/+$/,""):"https://websitedevelopmentagency.ae"}function f(a){let b=a.replace(/^\/+|\/+$/g,"").replace(/[.*+?^${}()|[\]\\]/g,"\\$&");return RegExp(`[ \\t]*<url>(?:(?!<\\/url>)[\\s\\S])*?<loc>[^<]*?\\/${b}\\/?<\\/loc>(?:(?!<\\/url>)[\\s\\S])*?<\\/url>\\s*`,"i")}async function g(){let a=await d.default.sitemap.findFirst({orderBy:{updatedAt:"desc"}});if(a&&a.content&&a.content.trim())return a.content.trim();let f=c.default.join(process.cwd(),"public/sitemap.xml.bak"),g=c.default.join(process.cwd(),"public/sitemap.xml"),h="";if(b.default.existsSync(f))h=b.default.readFileSync(f,"utf8").trim();else if(b.default.existsSync(g))h=b.default.readFileSync(g,"utf8").trim();else{let a;a=e(),h=`<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+  <url>
+    <loc>${a}/</loc>
+    <lastmod>${new Date().toISOString()}</lastmod>
+    <priority>1.00</priority>
+  </url>
+</urlset>`}return a?await d.default.sitemap.update({where:{id:a.id},data:{content:h}}):await d.default.sitemap.create({data:{content:h}}),h}async function h(b){let c=b.trim(),e=await d.default.sitemap.findFirst();e?await d.default.sitemap.update({where:{id:e.id},data:{content:c}}):await d.default.sitemap.create({data:{content:c}});try{let{revalidatePath:b}=await a.A(506728);b("/sitemap.xml")}catch(a){}return c}async function i(a,b=null){if(!a)return!1;let c=e(),d=a.replace(/^\/+|\/+$/g,""),j=`${c}/${d}`,k=new Date().toISOString(),l=await g();if(b){let a=b.replace(/^\/+|\/+$/g,"");if(a&&a!==d){let b=f(a);l=l.replace(b,"\n")}}let m=f(d),n=`  <url>
+    <loc>${j}</loc>
+    <lastmod>${k}</lastmod>
+    <priority>0.80</priority>
+  </url>
+`;return l=m.test(l)?l.replace(m,n):l.includes("</urlset>")?l.replace("</urlset>",`${n}</urlset>`):`${l}
+${n}`,await h(l),!0}async function j(a){if(!a)return!1;let b=a.replace(/^\/+|\/+$/g,""),c=await g(),d=f(b);return!!d.test(c)&&(c=c.replace(d,"\n"),await h(c),!0)}a.s(["addOrUpdateUrlInSitemap",0,i,"getOrInitSitemapContent",0,g,"removeUrlFromSitemap",0,j,"saveSitemapContent",0,h])},908127,a=>{"use strict";var b=a.i(814195),c=a.i(141693);a.s([],500644),a.i(500644),a.s(["005bdafbfa6915fab4d8f4cec1f055eef59742cf15",()=>c.getCssFiles,"40278c1787cd5d38c59bd4b34677641a76bedda149",()=>c.getCssContent,"40453c0985ef5b46429d1ddcaaff2ce1616ea20963",()=>c.createCustomPage,"4065b735521ed0316426081761949d0bd9594587ec",()=>c.updateCustomPage,"407661f090d7014fbf207e93da6a5cf4169162065a",()=>b.deleteSeoData,"40992153377095d44596a3c27c236259c271440830",()=>c.bulkUploadPages,"409cae20b3bd40dea39d4bc1d5d6395462031e9603",()=>c.deleteCssFile,"40b0faa53430297deb9bb3fa4c78fd1ac8a5175857",()=>c.getCustomPageBySlug,"40b2aedb571cac86665475e7cb340fadaf7a97d2e3",()=>b.getSeoById,"40bdac6306f479cb9ad25461d013d423b05110d89f",()=>c.deleteCustomPage,"40d6e937686819d37b0f822c8292de2d5b2fbbbba5",()=>c.getCustomPageById,"40e8f7c53dfc3808a0d88189cf3c6c122fdd68afb8",()=>b.createSeoData,"605826a13ecd4da2e695793f6460dc0885a0efe6f9",()=>b.updateSeoData,"605a19938db21d245c0f2874d378e941a1c3f34935",()=>c.getCustomPages,"607bef669a79d4732b36803aac1950e415f4a14571",()=>c.saveCssFile,"6094cc96919123646ad48bb2eb440fc0afc31e70bf",()=>b.getSeoData,"7f49b729257b5c20d4595618e9b439da6764246b54",()=>b.getSeoDataByPageUrl],908127)},506728,a=>{a.v(a=>Promise.resolve().then(()=>a(118558)))}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__0630__~._.js.map

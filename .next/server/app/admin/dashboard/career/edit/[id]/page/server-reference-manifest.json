@@ -1,6 +1,6 @@
 {
   "node": {
-    "40eb25da5671ef15992a099f3d73a53c175f955534": {
+    "40bb33b0b1fa847ef7e738acada8a0709666cec0ce": {
       "workers": {
         "app/admin/dashboard/career/edit/[id]/page": {
           "moduleId": 423628,
@@ -12,7 +12,7 @@
       "exportedName": "getJobPostingById",
       "filename": "src/app/admin/dashboard/career/actions.js"
     },
-    "6043b99a76174f7cd4ddda1ff3c8277e4a8aea9469": {
+    "6067f4fae816848f98d32d2d919740c39bf9740a90": {
       "workers": {
         "app/admin/dashboard/career/edit/[id]/page": {
           "moduleId": 423628,

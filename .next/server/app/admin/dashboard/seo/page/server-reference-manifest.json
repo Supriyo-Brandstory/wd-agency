@@ -1,6 +1,6 @@
 {
   "node": {
-    "60996ec5b8efcbc58cb1cec1d16d337f244f131b84": {
+    "6094cc96919123646ad48bb2eb440fc0afc31e70bf": {
       "workers": {
         "app/admin/dashboard/seo/page": {
           "moduleId": 114,
@@ -12,7 +12,7 @@
       "exportedName": "getSeoData",
       "filename": "src/app/admin/dashboard/seo/actions.js"
     },
-    "401e94651cebb5454c91d5c62324e306c8615973ad": {
+    "407661f090d7014fbf207e93da6a5cf4169162065a": {
       "workers": {
         "app/admin/dashboard/seo/page": {
           "moduleId": 114,

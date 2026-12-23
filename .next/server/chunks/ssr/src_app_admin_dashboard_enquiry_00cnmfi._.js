@@ -1,0 +1,3 @@
+module.exports=[320279,166376,a=>{"use strict";var b=a.i(405050);let c=(0,b.createServerReference)("60c9b28c55ce3a892510d7667403d7c0b8ab4b785b",b.callServer,void 0,b.findSourceMapURL,"getEnquiries");a.s(["getEnquiries",0,c],320279);let d=(0,b.createServerReference)("4019d7c1b73260278a707375d12cf97b254b6fb4f5",b.callServer,void 0,b.findSourceMapURL,"deleteEnquiry");a.s(["deleteEnquiry",0,d],166376)},453416,a=>{"use strict";a.s([],319543),a.i(319543);var b=a.i(893347);a.i(320279),a.i(166376),a.s(["createEnquiry",()=>b.createEnquiry],453416)}];
+
+//# sourceMappingURL=src_app_admin_dashboard_enquiry_00cnmfi._.js.map

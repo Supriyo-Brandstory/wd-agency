@@ -1,3 +1,0 @@
-module.exports=[263597,479052,a=>{"use strict";var b=a.i(405050);let c=(0,b.createServerReference)("607f72f80b4036206fd01440b9065da0b8dcf3acde",b.callServer,void 0,b.findSourceMapURL,"getEnquiries");a.s(["getEnquiries",0,c],263597);let d=(0,b.createServerReference)("400865ddac0f52c43e08afb7b1c7d26b33235a1240",b.callServer,void 0,b.findSourceMapURL,"deleteEnquiry");a.s(["deleteEnquiry",0,d],479052)},453416,a=>{"use strict";a.s([],319543),a.i(319543);var b=a.i(442534);a.i(263597),a.i(479052),a.s(["createEnquiry",()=>b.createEnquiry],453416)}];
-
-//# sourceMappingURL=src_app_admin_dashboard_enquiry_0ufipac._.js.map

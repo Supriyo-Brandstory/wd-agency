@@ -11,6 +11,7 @@ const Sidebar = () => {
     { href: "/admin/dashboard/seo", label: "SEO", icon: "⚙️" },
     { href: "/admin/dashboard/sitemap", label: "Sitemap", icon: "🌐" },
     { href: "/admin/dashboard/enquiry", label: "Enquiry", icon: "📧" },
+    { href: "/admin/enquiries-export-csv", label: "Leads Sheet", icon: "📋" },
     { href: "/admin/dashboard/career", label: "Careers", icon: "💼" },
     {
       href: "/admin/dashboard/blog-category",

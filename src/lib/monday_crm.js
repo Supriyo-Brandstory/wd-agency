@@ -3,10 +3,14 @@
 export async function sendToMondayCRM(data) {
     try {
         const apiToken = process.env.MONDAY_API_KEY;
+        if (!apiToken) {
+            console.error("MONDAY_API_KEY is not defined in environment variables");
+            return { success: false, error: "MONDAY_API_KEY missing" };
+        }
 
         // Board and Group IDs
-        const boardId = "5026985125";
-        const groupId = "topics";
+        const boardId = process.env.MONDAY_CONTACT_BOARD_ID || "5026985125";
+        const groupId = process.env.MONDAY_CONTACT_GROUP_ID || "topics";
 
         const serviceMap = {
             web: "Web Development",
@@ -70,6 +74,7 @@ export async function sendToMondayCRM(data) {
             headers: {
                 "Content-Type": "application/json",
                 Authorization: apiToken,
+                "API-Version": "2024-10",
             },
             body: JSON.stringify({ query, variables }),
         });
@@ -80,7 +85,7 @@ export async function sendToMondayCRM(data) {
             result = JSON.parse(responseText);
         } catch (e) {
             console.error("Invalid response from Monday API:", responseText);
-            return false;
+            return { success: false, error: "Invalid JSON response from Monday API" };
         }
 
         // Logging for debugging (visible in server logs)
@@ -89,13 +94,18 @@ export async function sendToMondayCRM(data) {
 
         if (result.errors) {
             console.error("Monday CRM API Errors:", JSON.stringify(result.errors, null, 2));
-            return false;
+            return { success: false, error: result.errors[0]?.message || "Monday API error" };
         }
 
-        return result.data && result.data.create_item ? true : false;
+        const itemId = result?.data?.create_item?.id;
+        if (!itemId) {
+            return { success: false, error: "Failed to create item in Monday CRM" };
+        }
+
+        return { success: true, itemId: String(itemId) };
 
     } catch (error) {
         console.error("Monday API Catch Error:", error);
-        return false;
+        return { success: false, error: error.message };
     }
 }

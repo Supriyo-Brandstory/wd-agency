@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import { getEnquiries, deleteEnquiry } from "./action";
 import Pagination from "@/app/admin/components/Pagination";
 
@@ -39,7 +40,23 @@ export default function EnquiryPage() {
 
   return (
     <div className="p-6 bg-gray-100 min-h-screen">
-      <h1 className="text-3xl font-bold mb-6 text-gray-800">Enquiries</h1>
+      <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
+        <h1 className="text-3xl font-bold text-gray-800">Enquiries</h1>
+        <div className="flex flex-wrap gap-2">
+          <Link
+            href="/admin/enquiries-export-csv"
+            className="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-md text-sm font-medium"
+          >
+            View Leads Sheet
+          </Link>
+          <a
+            href="/api/admin/enquiries-export-csv?download=xlsx"
+            className="bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded-md text-sm font-medium"
+          >
+            Download Excel (.xlsx)
+          </a>
+        </div>
+      </div>
 
       {loading ? (
         <p className="text-gray-600">Loading enquiries...</p>
@@ -53,6 +70,7 @@ export default function EnquiryPage() {
                   "Email Address",
                   "Phone Number",
                   "Submit By",
+                  "Monday CRM",
                   "Actions",
                 ].map((header) => (
                   <th
@@ -109,6 +127,17 @@ export default function EnquiryPage() {
                     </div>
                   </td>
                   <td className="px-6 py-4 whitespace-nowrap text-sm">
+                    {enquiry.mondayItemId ? (
+                      <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-800">
+                        Synced #{enquiry.mondayItemId}
+                      </span>
+                    ) : (
+                      <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-100 text-amber-800">
+                        Not Synced
+                      </span>
+                    )}
+                  </td>
+                  <td className="px-6 py-4 whitespace-nowrap text-sm">
                     <div className="flex gap-2">
                       <button
                         onClick={() => setSelectedEnquiry(enquiry)}
@@ -159,6 +188,18 @@ export default function EnquiryPage() {
             <p className="text-gray-700">
               <strong>Submit By:</strong>{" "}
               {selectedEnquiry.submitted_page_url || "N/A"}
+            </p>
+            <p className="text-gray-700 mt-1">
+              <strong>Monday CRM:</strong>{" "}
+              {selectedEnquiry.mondayItemId ? (
+                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-800">
+                  Synced #{selectedEnquiry.mondayItemId}
+                </span>
+              ) : (
+                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-100 text-amber-800">
+                  Not Synced
+                </span>
+              )}
             </p>
             <hr className="my-4" />
             <p className="text-gray-700 whitespace-pre-line">

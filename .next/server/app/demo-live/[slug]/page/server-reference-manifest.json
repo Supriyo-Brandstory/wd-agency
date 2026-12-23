@@ -1,6 +1,6 @@
 {
   "node": {
-    "00d02b1cb412dfd480b9a7011780c7a85301e06be9": {
+    "00aadddabd7e3414b0e43121b4fe4c547543e52849": {
       "workers": {
         "app/demo-live/[slug]/page": {
           "moduleId": 836941,
@@ -12,55 +12,7 @@
       "exportedName": "getTemplates",
       "filename": "src/app/admin/dashboard/template/actions.js"
     },
-    "40154b7c44298eb6e326a2c25f2417e8f4af4f8993": {
-      "workers": {
-        "app/demo-live/[slug]/page": {
-          "moduleId": 836941,
-          "async": false,
-          "exportedName": "createTemplate",
-          "filename": "src/app/admin/dashboard/template/actions.js"
-        }
-      },
-      "exportedName": "createTemplate",
-      "filename": "src/app/admin/dashboard/template/actions.js"
-    },
-    "4027ab0cb194f25910d5d6a2aacff1a049dcd96513": {
-      "workers": {
-        "app/demo-live/[slug]/page": {
-          "moduleId": 836941,
-          "async": false,
-          "exportedName": "getTemplateById",
-          "filename": "src/app/admin/dashboard/template/actions.js"
-        }
-      },
-      "exportedName": "getTemplateById",
-      "filename": "src/app/admin/dashboard/template/actions.js"
-    },
-    "4036b314fea8da43aa275fdaf20d5f0ccbeb602b78": {
-      "workers": {
-        "app/demo-live/[slug]/page": {
-          "moduleId": 836941,
-          "async": false,
-          "exportedName": "updateTemplate",
-          "filename": "src/app/admin/dashboard/template/actions.js"
-        }
-      },
-      "exportedName": "updateTemplate",
-      "filename": "src/app/admin/dashboard/template/actions.js"
-    },
-    "4062a0173334a0021656d2ba36b411accec73a813e": {
-      "workers": {
-        "app/demo-live/[slug]/page": {
-          "moduleId": 836941,
-          "async": false,
-          "exportedName": "deleteTemplate",
-          "filename": "src/app/admin/dashboard/template/actions.js"
-        }
-      },
-      "exportedName": "deleteTemplate",
-      "filename": "src/app/admin/dashboard/template/actions.js"
-    },
-    "406807774297a2a36e4c5bd7d3f7c0de41c1fa3e15": {
+    "4029ebcd0915bf546294efc29cba8b2c99ccb1a924": {
       "workers": {
         "app/demo-live/[slug]/page": {
           "moduleId": 836941,
@@ -72,7 +24,7 @@
       "exportedName": "getTemplateBySlug",
       "filename": "src/app/admin/dashboard/template/actions.js"
     },
-    "40aea235633fd19ca85d14c48e272033667f8d04c6": {
+    "40374b094259eef4e68f6a261939e42620c228f94b": {
       "workers": {
         "app/demo-live/[slug]/page": {
           "moduleId": 836941,
@@ -84,7 +36,55 @@
       "exportedName": "getTemplatesByCategory",
       "filename": "src/app/admin/dashboard/template/actions.js"
     },
-    "6045608363478be5d2fa74b218382c975555e2c2c0": {
+    "404e150d8eda7833515e2087de412246ad21ca0f50": {
+      "workers": {
+        "app/demo-live/[slug]/page": {
+          "moduleId": 836941,
+          "async": false,
+          "exportedName": "deleteTemplate",
+          "filename": "src/app/admin/dashboard/template/actions.js"
+        }
+      },
+      "exportedName": "deleteTemplate",
+      "filename": "src/app/admin/dashboard/template/actions.js"
+    },
+    "404e4faa4670f53707ce8a2d3cf5992fca2ea985f4": {
+      "workers": {
+        "app/demo-live/[slug]/page": {
+          "moduleId": 836941,
+          "async": false,
+          "exportedName": "getTemplateById",
+          "filename": "src/app/admin/dashboard/template/actions.js"
+        }
+      },
+      "exportedName": "getTemplateById",
+      "filename": "src/app/admin/dashboard/template/actions.js"
+    },
+    "408aafa38561b6994885695027763d96a62320b014": {
+      "workers": {
+        "app/demo-live/[slug]/page": {
+          "moduleId": 836941,
+          "async": false,
+          "exportedName": "createTemplate",
+          "filename": "src/app/admin/dashboard/template/actions.js"
+        }
+      },
+      "exportedName": "createTemplate",
+      "filename": "src/app/admin/dashboard/template/actions.js"
+    },
+    "408e3b3c979140917287930ff8236d61862559c663": {
+      "workers": {
+        "app/demo-live/[slug]/page": {
+          "moduleId": 836941,
+          "async": false,
+          "exportedName": "updateTemplate",
+          "filename": "src/app/admin/dashboard/template/actions.js"
+        }
+      },
+      "exportedName": "updateTemplate",
+      "filename": "src/app/admin/dashboard/template/actions.js"
+    },
+    "6068e9ee993010c135ecf45b1cb9f479532364b802": {
       "workers": {
         "app/demo-live/[slug]/page": {
           "moduleId": 836941,
@@ -96,7 +96,7 @@
       "exportedName": "getAllTemplatesAdmin",
       "filename": "src/app/admin/dashboard/template/actions.js"
     },
-    "70ab4fb21c89fcf7ad5d8f40b885563b108958a85d": {
+    "70aa1e865a93c75f1c2defd6aaa96762a67fd62325": {
       "workers": {
         "app/demo-live/[slug]/page": {
           "moduleId": 836941,

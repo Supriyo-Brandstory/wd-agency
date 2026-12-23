@@ -3,7 +3,6 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 import styles from "@/app/(frontend)/assets/style/contact/contactForm.module.css";
 import { createEnquiry } from "@/app/admin/dashboard/enquiry/action";
-import { sendToMondayCRM } from "@/lib/monday_crm";
 
 export default function ContactForm() {
   const [fullName, setFullName] = useState("");
@@ -14,6 +13,7 @@ export default function ContactForm() {
   const [projectBudget, setProjectBudget] = useState("");
   const [projectDetails, setProjectDetails] = useState("");
   const [successMessage, setSuccessMessage] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
   const containerVariants = {
     hidden: { opacity: 0, y: -40 },
@@ -26,35 +26,43 @@ export default function ContactForm() {
 
   async function handleSubmit(event) {
     event.preventDefault();
+    if (isSubmitting) return;
 
-    const data = {
-      fullName,
-      emailAddress,
-      phoneNumber,
-      companyName,
-      serviceInterestedIn,
-      projectBudget,
-      projectDetails,
-      submitted_page_url: window.location.pathname,
-    };
+    setIsSubmitting(true);
+    setSuccessMessage("");
 
-    const result = await createEnquiry(data);
+    try {
+      const data = {
+        fullName,
+        emailAddress,
+        phoneNumber,
+        companyName,
+        serviceInterestedIn,
+        projectBudget,
+        projectDetails,
+        submitted_page_url: window.location.pathname,
+      };
 
-    if (result.success) {
-      // Send data to Monday CRM
-      await sendToMondayCRM(data);
+      const result = await createEnquiry(data);
 
-      setSuccessMessage("Enquiry submitted successfully!");
-      setFullName("");
-      setEmailAddress("");
-      setPhoneNumber("");
-      setCompanyName("");
-      setServiceInterestedIn("");
-      setProjectBudget("");
-      setProjectDetails("");
-    } else {
-      console.error("Error submitting enquiry:", result);
+      if (result.success) {
+        setSuccessMessage("Enquiry submitted successfully!");
+        setFullName("");
+        setEmailAddress("");
+        setPhoneNumber("");
+        setCompanyName("");
+        setServiceInterestedIn("");
+        setProjectBudget("");
+        setProjectDetails("");
+      } else {
+        console.error("Error submitting enquiry:", result);
+        alert("Error submitting enquiry. Please try again.");
+      }
+    } catch (error) {
+      console.error("Error submitting enquiry:", error);
       alert("Error submitting enquiry. Please try again.");
+    } finally {
+      setIsSubmitting(false);
     }
   }
 
@@ -179,8 +187,41 @@ export default function ContactForm() {
           </div>
 
           <div className="mt-10 text-center">
-            <button type="submit" className="blue-btn">
-              Send Message
+            <button
+              type="submit"
+              disabled={isSubmitting}
+              className={`blue-btn inline-flex items-center justify-center gap-2 ${
+                isSubmitting ? "opacity-60 cursor-not-allowed pointer-events-none" : ""
+              }`}
+            >
+              {isSubmitting ? (
+                <>
+                  <svg
+                    className="animate-spin h-4 w-4 text-current"
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <circle
+                      className="opacity-25"
+                      cx="12"
+                      cy="12"
+                      r="10"
+                      stroke="currentColor"
+                      strokeWidth="4"
+                    />
+                    <path
+                      className="opacity-75"
+                      fill="currentColor"
+                      d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"
+                    />
+                  </svg>
+                  <span>Sending...</span>
+                </>
+              ) : (
+                "Send Message"
+              )}
             </button>
           </div>
         </form>

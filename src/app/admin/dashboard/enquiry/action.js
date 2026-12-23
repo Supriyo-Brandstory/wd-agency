@@ -2,6 +2,10 @@
 
 import db from '../../../../../prisma/db';
 import { verifyAdmin } from "@/lib/auth";
+import { sendContactEnquiryEmail } from "@/lib/mailer";
+import { sendToMondayCRM } from "@/lib/monday_crm";
+import { LeadCsvService } from "@/lib/lead_csv_service";
+
 export async function createEnquiry(data) {
   try {
     // Optional: Validate required fields
@@ -9,7 +13,7 @@ export async function createEnquiry(data) {
       throw new Error("Full name and email address are required");
     }
 
-    const enquiry = await db.enquiry.create({
+    let enquiry = await db.enquiry.create({
       data: {
         fullName: data.fullName,
         emailAddress: data.emailAddress,
@@ -21,6 +25,48 @@ export async function createEnquiry(data) {
         submitted_page_url: data.submitted_page_url || "",
       },
     });
+
+    // Push to Monday.com CRM and save mondayItemId
+    let mondayItemId = null;
+    try {
+      const crmResult = await sendToMondayCRM(data);
+      if (crmResult?.success && crmResult.itemId) {
+        mondayItemId = crmResult.itemId;
+        enquiry = await db.enquiry.update({
+          where: { id: enquiry.id },
+          data: { mondayItemId },
+        });
+      }
+    } catch (crmError) {
+      console.error("Monday CRM sync error:", crmError);
+    }
+
+    // Append to combined CSV (non-blocking on failure)
+    try {
+      await LeadCsvService.appendLead({
+        leadType: "Contact Us",
+        name: data.fullName,
+        email: data.emailAddress,
+        phone: data.phoneNumber || "",
+        companyOrPosition: data.companyName || "",
+        servicesOrExperience: data.serviceInterestedIn || "",
+        budgetOrNationality: data.projectBudget || "",
+        messageOrDetails: data.projectDetails || "",
+        pageUrl: data.submitted_page_url || "",
+        mondayStatus: mondayItemId ? "Synced" : "Not Synced",
+        mondayItemId: mondayItemId || "",
+        submittedAt: enquiry.createdAt.toISOString(),
+      });
+    } catch (csvError) {
+      console.error("CSV append error (contact):", csvError);
+    }
+
+    // Non-blocking SMTP email notification
+    try {
+      await sendContactEnquiryEmail(data);
+    } catch (mailError) {
+      console.error("SMTP email error (contact):", mailError);
+    }
 
     return { success: true, data: enquiry };
   } catch (error) {

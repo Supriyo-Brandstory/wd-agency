@@ -529,13 +529,37 @@
         "x-next-revalidated-tags",
         "x-next-revalidate-tag-token"
       ]
+    },
+    "/admin/enquiries-export-csv": {
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/admin/enquiries-export-csv",
+      "dataRoute": "/admin/enquiries-export-csv.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
     }
   },
   "dynamicRoutes": {},
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "906cf14d7f4140b9d35def55753c8ddd",
-    "previewModeSigningKey": "8d4e62f87715a79835e17059b5476b30ab110a6a29d878bf53c30d088f6c4147",
-    "previewModeEncryptionKey": "bce05c90e38197e32b214be5d248059969ebdfdbdd062bf708cbb133d664c8d5"
+    "previewModeId": "7fe387ceffc2c330240fb1d215eeff31",
+    "previewModeSigningKey": "d774757a21e1302e004c4a87b1ac414581f195eee84ad3b433e488a05b1a20bd",
+    "previewModeEncryptionKey": "5feddd5b4e23907a6b30818f2d906c45f47ebb7831153d15e6ef86b447e2eb28"
   }
 }

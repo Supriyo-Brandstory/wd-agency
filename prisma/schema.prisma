@@ -16,16 +16,17 @@ model Admin {
 }
 
 model Enquiry {
-  id              Int      @id @default(autoincrement())
-  fullName        String
-  emailAddress    String
-  phoneNumber     String?
-  companyName     String?
+  id                  Int      @id @default(autoincrement())
+  fullName            String
+  emailAddress        String
+  phoneNumber         String?
+  companyName         String?
   serviceInterestedIn String
-  projectBudget   String?
-  projectDetails  String   @db.Text
-  submitted_page_url String?
-  createdAt       DateTime @default(now())
+  projectBudget       String?
+  projectDetails      String   @db.Text
+  mondayItemId        String?
+  submitted_page_url  String?
+  createdAt           DateTime @default(now())
 }
 
 model Seo {
